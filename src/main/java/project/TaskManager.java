@@ -95,4 +95,16 @@ public class TaskManager {
             System.out.println("Ошибка: " + e.getMessage());
         }
     }
+
+    public void countNotCompleted() {
+        System.out.println("=-=-=-=-=-=-=-=-=-=-=-=");
+        int count = 0;
+        for (Task element : list) {
+            if (element.getDone() == false) {
+                count += 1;
+            }
+        }
+        System.out.println("Количество невыполненных: " + count);
+        System.out.println("=-=-=-=-=-=-=-=-=-=-=-=");
+    }
 }

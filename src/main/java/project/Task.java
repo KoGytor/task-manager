@@ -33,6 +33,10 @@ public class Task {
         return id;
     }
 
+    public boolean getDone() {
+        return done;
+    }
+
     public String toLine() {
         return id + ";" + name + ";" + done;
     }

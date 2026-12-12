@@ -9,6 +9,7 @@ public class Main {
         System.out.println("3. Отметить выполненной");
         System.out.println("4. Удалить задачу");
         System.out.println("5. Сохранить в файл");
+        System.out.println("6. Количество невыполненных задач");
         System.out.println("0. Выйти");
         System.out.print("Введите номер операции: ");
     }
@@ -27,6 +28,7 @@ public class Main {
                 case 3 -> manager.markDone(scanner);
                 case 4 -> manager.removeTask(scanner);
                 case 5 -> manager.writeFile();
+                case 6 -> manager.countNotCompleted();
             }
         } while (choice != 0);
         manager.writeFile();
